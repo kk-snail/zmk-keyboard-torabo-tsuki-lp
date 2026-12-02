@@ -463,7 +463,7 @@ layers:
   - ''
   - ''
   - Ctl+L
-  - ''
+  - ↓
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - ''
